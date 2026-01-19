@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>E-Counsel - Online Counseling Appointments</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" style="display: flex; align-items: center;">
+                <img src="logo.jpg" alt="E-Counsel Logo" class="logo-img" width="100px" height="100px" style="border-radius: 50%; margin-right: 10px;">
+                <span style="font-size: 50px;">E-Counsel</span>
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Welcome to E-Counsel</h1>
+        <p>Your trusted online platform for professional counseling at Cavite State University- Bacoor Campus. Schedule an appointment today and take the first step towards better mental health.</p>
+        <a href="#dashboard" class="btn">Schedule Now</a>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>E-Counsel is dedicated to providing accessible, confidential online counseling services all the staffs and students at Cavite State University- Bacoor Campus. Our team of licensed therapists specializes in various areas including anxiety, depression, relationships, and career guidance. We believe in empowering individuals through compassionate support.</p>
+        <div class="stats">
+            <div>500+ Happy Clients</div>
+            <div>50+ Expert Counselors</div>
+            <div>24/7 Support</div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+            <div class="service">
+                <h3>Individual Counseling</h3>
+                <p>One-on-one sessions tailored to your needs.</p>
+            </div>
+            <div class="service">
+                <h3>Academic Concerns</h3>
+                <p>Strengthen relationships with expert guidance.</p>
+            </div>
+            <div class="service">
+                <h3>Group Sessions</h3>
+                <p>Join supportive groups for shared experiences.</p>
+            </div>
+            <div class="service">
+                <h3>Emergency Support</h3>
+                <p>Immediate help for urgent situations.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="dashboard">
+        <h2>Your Dashboard</h2>
+        <div class="appointment-form">
+            <h3>Schedule an Appointment</h3>
+            <form id="appointmentForm">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                
+                <label for="counselor">Select Counselor:</label>
+                <select id="counselor" required>
+                    <option value="">Choose...</option>
+                    <option value="Anxiety Specialist">Anxiety Specialist</option>
+                    <option value="Relationship Expert">Relationship Expert</option>
+                    <option value="Career Counselor">Career Counselor</option>
+                    <option value="Academic Counselor">Academic Counselor</option>
+                </select>
+                
+                <label for="date">Preferred Date:</label>
+                <input type="date" id="date" required>
+                
+                <label for="time">Preferred Time:</label>
+                <select id="time" required>
+                    <option value="">Choose...</option>
+                    <option value="9:00 AM">9:00 AM</option>
+                    <option value="10:00 AM">10:00 AM</option>
+                    <option value="2:00 PM">2:00 PM</option>
+                    <option value="4:00 PM">4:00 PM</option>
+                </select>
+                
+                <button type="submit" class="btn">Book Appointment</button>
+            </form>
+        </div>
+        <div class="appointments-list">
+            <h3>Your Upcoming Appointments</h3>
+            <ul id="appointments"></ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Reach out for more information or support.</p>
+        <form>
+            <label for="contactName">Name:</label>
+            <input type="text" id="contactName" required>
+            
+            <label for="contactEmail">Email:</label>
+            <input type="email" id="contactEmail" required>
+            
+            <label for="message">Message:</label>
+            <textarea id="message" required></textarea>
+            
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <div class="contact-info">
+            <p>Email: support@ecounsel.com</p>
+            <p>Phone: +63 9350318902</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 E-Counsel. All rights reserved.</p>
+    </footer>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js"></script>
+</body>
+</html>
